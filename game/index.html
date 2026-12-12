@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Maze — the moonlit hedge</title>
+<meta name="description" content="Guide the keeper through a moonlit hedge maze: find the brass key, open the vine gate, fill the garden map and reach the glowing exit against the clock.">
+<meta name="theme-color" content="#0b1026">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1026'/%3E%3Crect x='11' y='7' width='10' height='15' rx='2' fill='%23ffd166'/%3E%3Crect x='14' y='4' width='4' height='3' fill='%23b45309'/%3E%3C/svg%3E">
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #070a1a;
+    display: grid;
+    place-items: center;
+  }
+  #game {
+    display: block;
+    touch-action: none;
+    cursor: pointer;
+    box-shadow: 0 18px 70px rgba(0, 0, 0, 0.65);
+  }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Lantern Maze: walk with WASD, arrow keys or the mouse, find the brass key, open the vine gate and reach the glowing exit"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
